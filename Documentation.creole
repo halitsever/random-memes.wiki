@@ -12,7 +12,7 @@ Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/random
 
 **fromReddit**
 
-fromReddit(..args [String[subredditlocale:br,de,en,es,fr,in:,it,ru,tr]]): Promise<MemeFromReddit>
+fromReddit(..args [String[subredditlocale:br | de | en | es | fr | in | it | ru | tr]]): Promise<MemeFromReddit>
 
 Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/fromReddit.js|fromReddit.js]]
 
