@@ -1,0 +1,7 @@
+**random**
+
+random(): Promise<Meme>
+
+Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/random.js|random.js]]
+
+**Returns** Promise<Meme>
