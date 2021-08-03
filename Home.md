@@ -1,1 +1,1 @@
-Welcome to the random-memes wiki!
+Welcome to the random-memes documentation!
