@@ -5,3 +5,51 @@ random(): Promise<Meme>
 Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/random.js|random.js]]
 
 **Returns** Promise<Meme>
+
+
+
+----
+
+**fromReddit**
+
+fromReddit(..args [String[subredditlocale:br,de,en,es,fr,in:,it,ru,tr]]): Promise<MemeFromReddit>
+
+Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/fromReddit.js|fromReddit.js]]
+
+**Returns** Promise<Meme>
+
+
+
+----
+
+**createMeme**
+
+createMeme(..args imageurl | imagepath,[Object[toptext,bottomtext,savefile,filename,fileformat] Optional[getdataurl, getbuffer, font]): Promise<MemeFromReddit>
+
+Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/createMeme.js|createMeme.js]]
+
+**Returns** Promise<Image Data Url | Image Buffer | Image File>
+
+
+
+----
+
+**createDuoMeme**
+
+createMeme(..args imageurl | imagepath,[Object[photo1,photo2,photo1-x,photo1-y,photo2-x,photo2-y,savefile,filename,fileformat] Optional[getdataurl, getbuffer, font]): Promise<MemeFromReddit>
+
+Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/createDuoMeme.js|createDuoMeme.js]]
+
+**Returns** Promise<Image Data Url | Image Buffer | Image File>
+
+
+
+----
+
+**registerCustomFont**
+
+registerCustomFont(..args String[fontpath, fontname])
+
+Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/registerCustomFont.js|registerCustomFont.js]]
+
+**Returns** 
