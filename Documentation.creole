@@ -3,6 +3,8 @@
 random(): Promise<Meme>
 
 Defined in [[random.js|https://github.com/halitsever/random-memes/blob/main/src/lib/random.js]] 
+
+
 **Returns** Promise<Meme>
 
 
