@@ -2,8 +2,7 @@
 
 random(): Promise<Meme>
 
-Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/random.js|random.js]]
-
+Defined in [[random.js|https://github.com/halitsever/random-memes/blob/main/src/lib/random.js]] 
 **Returns** Promise<Meme>
 
 
@@ -14,7 +13,7 @@ Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/random
 
 fromReddit(..args [String[subredditlocale:br | de | en | es | fr | in | it | ru | tr]]): Promise<MemeFromReddit>
 
-Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/fromReddit.js|fromReddit.js]]
+Defined in [[fromReddit.js|https://github.com/halitsever/random-memes/blob/main/src/lib/fromReddit.js]]
 
 **Returns** Promise<Meme>
 
@@ -26,7 +25,7 @@ Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/fromRe
 
 createMeme(..args imageurl | imagepath,[Object[toptext,bottomtext,savefile,filename,fileformat] Optional[getdataurl, getbuffer, font]): Promise<MemeFromReddit>
 
-Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/createMeme.js|createMeme.js]]
+Defined in [[createMeme.js|https://github.com/halitsever/random-memes/blob/main/src/lib/createMeme.js]]
 
 **Returns** Promise<Image Data Url | Image Buffer | Image File>
 
@@ -38,7 +37,7 @@ Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/create
 
 createMeme(..args imageurl | imagepath,[Object[photo1,photo2,photo1-x,photo1-y,photo2-x,photo2-y,savefile,filename,fileformat] Optional[getdataurl, getbuffer, font]): Promise<MemeFromReddit>
 
-Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/createDuoMeme.js|createDuoMeme.js]]
+Defined in [[createDuoMeme.js|https://github.com/halitsever/random-memes/blob/main/src/lib/createDuoMeme.js]]
 
 **Returns** Promise<Image Data Url | Image Buffer | Image File>
 
@@ -50,6 +49,6 @@ Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/create
 
 registerCustomFont(..args String[fontpath, fontname])
 
-Defined in [[https://github.com/halitsever/random-memes/blob/main/src/lib/registerCustomFont.js|registerCustomFont.js]]
+Defined in [[registerCustomFont.js|https://github.com/halitsever/random-memes/blob/main/src/lib/registerCustomFont.js]]
 
 **Returns** 
