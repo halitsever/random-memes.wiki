@@ -25,7 +25,7 @@ Defined in [[fromReddit.js|https://github.com/halitsever/random-memes/blob/main/
 
 **createMeme**
 
-createMeme(..args imageurl | imagepath,[Object[toptext,bottomtext,savefile,filename,fileformat] Optional[getdataurl, getbuffer, font]): Promise<MemeFromReddit>
+createMeme(..args imageurl | imagepath,[Object[toptext,bottomtext,savefile,filename,fileformat] Optional[getdataurl, getbuffer, font, toptext-x, toptext-y, bottomtext-x, bottomtext-y]): Promise<MemeFromReddit>
 
 Defined in [[createMeme.js|https://github.com/halitsever/random-memes/blob/main/src/lib/createMeme.js]]
 
